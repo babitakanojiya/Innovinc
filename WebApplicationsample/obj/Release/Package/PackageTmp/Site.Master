@@ -1,0 +1,201 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site.master.cs" Inherits="WebApplicationsample.Site" %>
+
+<!DOCTYPE html>
+<html lang="en">
+<head runat="server">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title><asp:ContentPlaceHolder ID="TitleContent" runat="server" /></title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+    <style>
+        :root {
+            --primary-color: #0A2240;
+            --accent-color: #B68B4C;
+            --light-bg: #F5F5F5;
+            --white: #FFFFFF;
+        }
+        /* Navbar */
+        .navbar { background-color: var(--primary-color) !important; }
+        .navbar .nav-link { color: var(--white) !important; font-weight: 500; }
+        .navbar .nav-link:hover { color: var(--accent-color) !important; }
+        .navbar-brand img { height: 40px; }
+        .company-name { color: var(--white); font-size: 1rem; font-weight: 600; }
+        .contact-number { color: var(--white); }
+        /* Top Header */
+        .top-header { background-color: var(--accent-color); color: var(--white); }
+        .top-header a { color: var(--white); }
+        .top-header a:hover { text-decoration: underline; }
+        /* Footer */
+        footer { background-color: var(--primary-color); }
+        footer h5 { color: var(--accent-color); }
+        footer p, footer a { color: var(--white); }
+        footer a:hover { color: var(--accent-color); }
+        .btn-primary { background-color: var(--accent-color); border: none; }
+        .btn-primary:hover { background-color: #a0743f; }
+        /* Scroll to Top */
+        #scrollTopBtn { display: none; z-index: 999; background-color: var(--accent-color); border: none; }
+        .rounded-box {
+    border-radius: 10px; /* adjust value for desired curvature */
+    overflow: hidden; /* so content follows the curve */
+}
+        .top-header,
+footer {
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+    </style>
+</head>
+<body>
+<form runat="server">
+
+    <!-- Top Header -->
+    <div class="top-header py-2">
+        <div class="container d-flex justify-content-between align-items-center flex-wrap">
+            <!-- Left Side -->
+            <div class="d-flex align-items-center flex-wrap">
+                <i class="fas fa-envelope me-2"></i> 
+                <a href="mailto:support@innovinc.com">support@innovinc.com</a>
+               <%-- <span class="mx-3">
+                    <i class="fas fa-map-marker-alt me-2"></i>
+                    <a href="https://www.google.com/maps?q=Crystal+Tower+Belapur+Navi+Mumbai+Maharashtra+400614" target="_blank">
+                        Crystal Tower, Belapur, Navi Mumbai Maharashtra - 400614
+                    </a>
+                </span>--%>
+                <span class="mx-3">
+    <i class="fas fa-map-marker-alt me-2"></i>
+    <a href="https://www.google.com/maps?q=Dream+Ikon,+Sector+7,+Nerul,+Navi+Mumbai,+Maharashtra+400706,+India" target="_blank">
+        Dream Ikon, Sector 7, Nerul, Navi Mumbai, Maharashtra - 400706, India
+    </a>
+</span>
+
+            </div>
+            <!-- Right Side -->
+            <div class="d-flex align-items-center">
+                <div class="me-3">
+                    <i class="fas fa-phone me-2"></i> +91 97020 68335
+                </div>
+              <%--  <a href="#"><i class="fab fa-facebook-f me-3"></i></a>
+                <a href="#"><i class="fab fa-instagram me-3"></i></a>
+                <a href="#"><i class="fab fa-youtube me-3"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>--%>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark shadow-sm">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="Default.aspx">
+                <img src="image/Logo.PNG" alt="Innovinc Logo" class="me-2" />
+                <span class="company-name">INNOVINC – Connecting India to the World</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link" href="Default.aspx">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="About.aspx">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="Services.aspx">Our Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="Jobs.aspx">Jobs</a></li>
+                    <li class="nav-item"><a class="nav-link" href="Contact.aspx">Contact Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="Industries.aspx">Sectors</a></li>
+                </ul>
+               <%-- <div class="contact-number">
+                    <i class="fas fa-phone me-2"></i> +91 97020 68335
+                </div>--%>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <asp:ContentPlaceHolder ID="MainContent" runat="server" />
+
+    <!-- Footer -->
+    <footer class="pt-5 mt-5">
+        <div class="container">
+            <div class="row">
+                <!-- Get In Touch -->
+                <div class="col-md-6 mb-4">
+                    <h5 class="fw-bold">Get In Touch</h5>
+                    <p class="mb-1 fw-semibold">Address:</p>
+                    <%--<p>Crystal Tower, Belapur, Navi Mumbai Maharashtra - 400614</p>--%>
+                    <p>Dream Ikon ,Sector 7, Nerul, Navi Mumbai, Maharashtra 400706 - India</p>
+                    <p class="mb-1 fw-semibold">Call Now:</p>
+                    <p>+91 97020 68335</p>
+                    <p class="mb-1 fw-semibold">Email Now:</p>
+                    <p>support@innovinc.com</p>
+                </div>
+
+                <!-- Subscribe -->
+                <div class="col-md-6 mb-4">
+                    <h5 class="fw-bold">Subscribe</h5>
+                    <p>Subscribe to our newsletters to stay updated with the latest job openings.</p>
+                    <form class="mb-3">
+                        <input type="email" class="form-control mb-2" placeholder="Email">
+                        <button type="submit" class="btn btn-primary w-100">
+                            <i class="bi bi-envelope me-2"></i> Subscribe
+                        </button>
+                    </form>
+                    <div>
+                        <%--<a href="#" class="me-3"><i class="bi bi-facebook fs-4"></i></a>
+                        <a href="#" class="me-3"><i class="bi bi-instagram fs-4"></i></a>
+                        <a href="#" class="me-3"><i class="bi bi-youtube fs-4"></i></a>
+                        <a href="#"><i class="bi bi-linkedin fs-4"></i></a>--%>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom Bar -->
+            <div class="d-flex justify-content-between align-items-center border-top border-secondary pt-3 mt-4 flex-wrap">
+                <!-- Left -->
+                <div>
+                    <a href="#" class="text-decoration-none me-3" style="color:var(--accent-color)">Career</a>
+                    <a href="#" class="text-decoration-none" style="color:var(--accent-color)">Support</a>
+                </div>
+                <!-- Center -->
+                <p class="mb-0 text-center">&copy; 2018 | Innovinc – Connecting India to the World.</p>
+                <!-- Right -->
+                <div>
+                    <a href="#" class="text-decoration-none me-3" style="color:var(--accent-color)">Privacy Policy</a>
+                    <a href="#" class="text-decoration-none" style="color:var(--accent-color)">Terms</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Scroll to Top Button -->
+        <button id="scrollTopBtn" class="btn rounded-circle position-fixed" style="bottom: 20px; left: 50%; transform: translateX(-50%);">
+            <i class="bi bi-arrow-up text-white"></i>
+        </button>
+    </footer>
+</form>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Scroll to Top Script -->
+<script>
+    const scrollTopBtn = document.getElementById("scrollTopBtn");
+    window.addEventListener("scroll", () => {
+        const scrollPosition = window.innerHeight + window.scrollY;
+        const pageHeight = document.body.offsetHeight;
+        if (pageHeight - scrollPosition < 200) {
+            scrollTopBtn.style.display = "block";
+        } else {
+            scrollTopBtn.style.display = "none";
+        }
+    });
+    scrollTopBtn.addEventListener("click", () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+</script>
+</body>
+</html>

@@ -1,0 +1,138 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\Babita\\project\\WebApplicationsample\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5D247722-0A61-4152-9152-43F28D0AA34B}|WebApplicationsample\\WebApplicationsample.csproj|F:\\Babita\\project\\WebApplicationsample\\webapplicationsample\\industries.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{5D247722-0A61-4152-9152-43F28D0AA34B}|WebApplicationsample\\WebApplicationsample.csproj|solutionrelative:webapplicationsample\\industries.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D247722-0A61-4152-9152-43F28D0AA34B}|WebApplicationsample\\WebApplicationsample.csproj|f:\\babita\\project\\webapplicationsample\\webapplicationsample\\site.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
+      "RelativeMoniker": "D:0:0:{5D247722-0A61-4152-9152-43F28D0AA34B}|WebApplicationsample\\WebApplicationsample.csproj|solutionrelative:webapplicationsample\\site.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D247722-0A61-4152-9152-43F28D0AA34B}|WebApplicationsample\\WebApplicationsample.csproj|F:\\Babita\\project\\WebApplicationsample\\webapplicationsample\\services.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{5D247722-0A61-4152-9152-43F28D0AA34B}|WebApplicationsample\\WebApplicationsample.csproj|solutionrelative:webapplicationsample\\services.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D247722-0A61-4152-9152-43F28D0AA34B}|WebApplicationsample\\WebApplicationsample.csproj|F:\\Babita\\project\\WebApplicationsample\\webapplicationsample\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{5D247722-0A61-4152-9152-43F28D0AA34B}|WebApplicationsample\\WebApplicationsample.csproj|solutionrelative:webapplicationsample\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D247722-0A61-4152-9152-43F28D0AA34B}|WebApplicationsample\\WebApplicationsample.csproj|F:\\Babita\\project\\WebApplicationsample\\webapplicationsample\\about.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{5D247722-0A61-4152-9152-43F28D0AA34B}|WebApplicationsample\\WebApplicationsample.csproj|solutionrelative:webapplicationsample\\about.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D247722-0A61-4152-9152-43F28D0AA34B}|WebApplicationsample\\WebApplicationsample.csproj|F:\\Babita\\project\\WebApplicationsample\\webapplicationsample\\jobs.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{5D247722-0A61-4152-9152-43F28D0AA34B}|WebApplicationsample\\WebApplicationsample.csproj|solutionrelative:webapplicationsample\\jobs.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D247722-0A61-4152-9152-43F28D0AA34B}|WebApplicationsample\\WebApplicationsample.csproj|F:\\Babita\\project\\WebApplicationsample\\webapplicationsample\\contact.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{5D247722-0A61-4152-9152-43F28D0AA34B}|WebApplicationsample\\WebApplicationsample.csproj|solutionrelative:webapplicationsample\\contact.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Services.aspx",
+              "DocumentMoniker": "F:\\Babita\\project\\WebApplicationsample\\WebApplicationsample\\Services.aspx",
+              "RelativeDocumentMoniker": "WebApplicationsample\\Services.aspx",
+              "ToolTip": "F:\\Babita\\project\\WebApplicationsample\\WebApplicationsample\\Services.aspx",
+              "RelativeToolTip": "WebApplicationsample\\Services.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-15T13:10:29.067Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Industries.aspx",
+              "DocumentMoniker": "F:\\Babita\\project\\WebApplicationsample\\WebApplicationsample\\Industries.aspx",
+              "RelativeDocumentMoniker": "WebApplicationsample\\Industries.aspx",
+              "ToolTip": "F:\\Babita\\project\\WebApplicationsample\\WebApplicationsample\\Industries.aspx",
+              "RelativeToolTip": "WebApplicationsample\\Industries.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-14T02:36:00.047Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "jobs.aspx",
+              "DocumentMoniker": "F:\\Babita\\project\\WebApplicationsample\\WebApplicationsample\\jobs.aspx",
+              "RelativeDocumentMoniker": "WebApplicationsample\\jobs.aspx",
+              "ToolTip": "F:\\Babita\\project\\WebApplicationsample\\WebApplicationsample\\jobs.aspx",
+              "RelativeToolTip": "WebApplicationsample\\jobs.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-13T02:23:04.282Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Contact.aspx",
+              "DocumentMoniker": "F:\\Babita\\project\\WebApplicationsample\\WebApplicationsample\\Contact.aspx",
+              "RelativeDocumentMoniker": "WebApplicationsample\\Contact.aspx",
+              "ToolTip": "F:\\Babita\\project\\WebApplicationsample\\WebApplicationsample\\Contact.aspx",
+              "RelativeToolTip": "WebApplicationsample\\Contact.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-13T02:12:51.383Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Site.Master",
+              "DocumentMoniker": "F:\\Babita\\project\\WebApplicationsample\\WebApplicationsample\\Site.Master",
+              "RelativeDocumentMoniker": "WebApplicationsample\\Site.Master",
+              "ToolTip": "F:\\Babita\\project\\WebApplicationsample\\WebApplicationsample\\Site.Master",
+              "RelativeToolTip": "WebApplicationsample\\Site.Master",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-12T02:18:56.697Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Default.aspx",
+              "DocumentMoniker": "F:\\Babita\\project\\WebApplicationsample\\WebApplicationsample\\Default.aspx",
+              "RelativeDocumentMoniker": "WebApplicationsample\\Default.aspx",
+              "ToolTip": "F:\\Babita\\project\\WebApplicationsample\\WebApplicationsample\\Default.aspx",
+              "RelativeToolTip": "WebApplicationsample\\Default.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-12T02:16:06.307Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "About.aspx",
+              "DocumentMoniker": "F:\\Babita\\project\\WebApplicationsample\\WebApplicationsample\\About.aspx",
+              "RelativeDocumentMoniker": "WebApplicationsample\\About.aspx",
+              "ToolTip": "F:\\Babita\\project\\WebApplicationsample\\WebApplicationsample\\About.aspx",
+              "RelativeToolTip": "WebApplicationsample\\About.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-09T03:52:48.521Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

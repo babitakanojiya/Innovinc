@@ -1,0 +1,260 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- https://go.microsoft.com/fwlink/?LinkID=208121. -->
+<Project>
+  <PropertyGroup>
+    <_PublishTargetUrl>F:\Babita\project\WebApplicationsample\WebApplicationsample\PublishOutput</_PublishTargetUrl>
+    <History>True|2025-08-16T09:16:30.2271153Z||;</History>
+    <LastFailureDetails />
+  </PropertyGroup>
+  <ItemGroup>
+    <File Include="About.aspx">
+      <publishTime>08/15/2025 19:50:46</publishTime>
+    </File>
+    <File Include="Apply.aspx">
+      <publishTime>08/08/2025 18:47:46</publishTime>
+    </File>
+    <File Include="bin/Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll">
+      <publishTime>05/24/2018 13:38:22</publishTime>
+    </File>
+    <File Include="bin/roslyn/csc.exe">
+      <publishTime>05/24/2018 13:38:22</publishTime>
+    </File>
+    <File Include="bin/roslyn/csc.exe.config">
+      <publishTime>05/24/2018 13:38:22</publishTime>
+    </File>
+    <File Include="bin/roslyn/csc.rsp">
+      <publishTime>05/24/2018 13:38:22</publishTime>
+    </File>
+    <File Include="bin/roslyn/csi.exe">
+      <publishTime>05/24/2018 13:38:22</publishTime>
+    </File>
+    <File Include="bin/roslyn/csi.exe.config">
+      <publishTime>05/24/2018 13:38:22</publishTime>
+    </File>
+    <File Include="bin/roslyn/csi.rsp">
+      <publishTime>05/24/2018 13:38:22</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.Build.Tasks.CodeAnalysis.dll">
+      <publishTime>05/24/2018 13:38:22</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.CodeAnalysis.CSharp.dll">
+      <publishTime>05/24/2018 13:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.CodeAnalysis.CSharp.Scripting.dll">
+      <publishTime>05/24/2018 13:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.CodeAnalysis.dll">
+      <publishTime>05/24/2018 13:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.CodeAnalysis.Scripting.dll">
+      <publishTime>05/24/2018 13:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.CodeAnalysis.VisualBasic.dll">
+      <publishTime>05/24/2018 13:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.CSharp.Core.targets">
+      <publishTime>05/24/2018 13:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.DiaSymReader.Native.amd64.dll">
+      <publishTime>05/24/2018 13:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.DiaSymReader.Native.x86.dll">
+      <publishTime>05/24/2018 13:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.Managed.Core.targets">
+      <publishTime>05/24/2018 13:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.VisualBasic.Core.targets">
+      <publishTime>05/24/2018 13:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.AppContext.dll">
+      <publishTime>05/24/2018 13:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Collections.Immutable.dll">
+      <publishTime>05/24/2018 13:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Console.dll">
+      <publishTime>05/24/2018 13:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Diagnostics.FileVersionInfo.dll">
+      <publishTime>05/24/2018 13:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Diagnostics.StackTrace.dll">
+      <publishTime>05/24/2018 13:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.IO.Compression.dll">
+      <publishTime>05/24/2018 13:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.IO.FileSystem.dll">
+      <publishTime>05/24/2018 13:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.IO.FileSystem.Primitives.dll">
+      <publishTime>05/24/2018 13:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.IO.Pipes.AccessControl.dll">
+      <publishTime>05/24/2018 13:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.IO.Pipes.dll">
+      <publishTime>05/24/2018 13:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Reflection.Metadata.dll">
+      <publishTime>05/24/2018 13:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Security.AccessControl.dll">
+      <publishTime>05/24/2018 13:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Security.Claims.dll">
+      <publishTime>05/24/2018 13:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Security.Cryptography.Algorithms.dll">
+      <publishTime>05/24/2018 13:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Security.Cryptography.Encoding.dll">
+      <publishTime>05/24/2018 13:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Security.Cryptography.Primitives.dll">
+      <publishTime>05/24/2018 13:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Security.Cryptography.X509Certificates.dll">
+      <publishTime>05/24/2018 13:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Security.Principal.Windows.dll">
+      <publishTime>05/24/2018 13:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Text.Encoding.CodePages.dll">
+      <publishTime>05/24/2018 13:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.ValueTuple.dll">
+      <publishTime>05/24/2018 13:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Xml.ReaderWriter.dll">
+      <publishTime>05/24/2018 13:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Xml.XmlDocument.dll">
+      <publishTime>05/24/2018 13:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Xml.XPath.dll">
+      <publishTime>05/24/2018 13:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Xml.XPath.XDocument.dll">
+      <publishTime>05/24/2018 13:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/vbc.exe">
+      <publishTime>05/24/2018 13:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/vbc.exe.config">
+      <publishTime>05/24/2018 13:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/vbc.rsp">
+      <publishTime>05/24/2018 13:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/VBCSCompiler.exe">
+      <publishTime>05/24/2018 13:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/VBCSCompiler.exe.config">
+      <publishTime>05/24/2018 13:38:24</publishTime>
+    </File>
+    <File Include="bin/WebApplicationsample.dll">
+      <publishTime>08/16/2025 14:46:25</publishTime>
+    </File>
+    <File Include="bin/WebApplicationsample.pdb">
+      <publishTime>08/16/2025 14:46:25</publishTime>
+    </File>
+    <File Include="Contact.aspx">
+      <publishTime>08/15/2025 19:09:10</publishTime>
+    </File>
+    <File Include="Default.aspx">
+      <publishTime>08/16/2025 14:23:32</publishTime>
+    </File>
+    <File Include="image/about as top.png">
+      <publishTime>08/15/2025 18:00:18</publishTime>
+    </File>
+    <File Include="image/About Us.PNG">
+      <publishTime>08/12/2025 09:08:52</publishTime>
+    </File>
+    <File Include="image/ARC Welder %28Shielded Metal Arc Welding SMAW%29.png">
+      <publishTime>08/14/2025 08:02:47</publishTime>
+    </File>
+    <File Include="image/CONTACTIMG.png">
+      <publishTime>08/15/2025 19:08:32</publishTime>
+    </File>
+    <File Include="image/Fabricator Welder.png">
+      <publishTime>08/15/2025 17:20:01</publishTime>
+    </File>
+    <File Include="image/Flux-Cored Arc Welder %28FCAW%29.png">
+      <publishTime>08/15/2025 13:54:36</publishTime>
+    </File>
+    <File Include="image/Gas Welder  Oxy-Acetylene Welder.png">
+      <publishTime>08/15/2025 13:51:46</publishTime>
+    </File>
+    <File Include="image/INNOVINC LOGO 1.jpeg">
+      <publishTime>08/08/2025 23:11:06</publishTime>
+    </File>
+    <File Include="image/Innovinc_Design_With_Name.png">
+      <publishTime>08/08/2025 23:39:58</publishTime>
+    </File>
+    <File Include="image/Logo.PNG">
+      <publishTime>08/12/2025 08:07:00</publishTime>
+    </File>
+    <File Include="image/logoforallpage.PNG">
+      <publishTime>08/15/2025 18:43:05</publishTime>
+    </File>
+    <File Include="image/logoonly.PNG">
+      <publishTime>08/15/2025 19:37:42</publishTime>
+    </File>
+    <File Include="image/MIG Welder %28Metal Inert Gas%29.png">
+      <publishTime>08/14/2025 08:03:12</publishTime>
+    </File>
+    <File Include="image/Picture1.jpg">
+      <publishTime>08/12/2025 07:43:21</publishTime>
+    </File>
+    <File Include="image/Pipe Welder %28Pipeline &amp; Industrial Welding%29.png">
+      <publishTime>08/14/2025 08:03:18</publishTime>
+    </File>
+    <File Include="image/register.jpg">
+      <publishTime>08/13/2025 08:18:31</publishTime>
+    </File>
+    <File Include="image/registration.png">
+      <publishTime>08/15/2025 18:55:11</publishTime>
+    </File>
+    <File Include="image/sector %282%29.png">
+      <publishTime>08/15/2025 17:52:21</publishTime>
+    </File>
+    <File Include="image/sectorheder.jfif">
+      <publishTime>08/14/2025 08:16:29</publishTime>
+    </File>
+    <File Include="image/Spot Welder %28Resistance Welding%29.png">
+      <publishTime>08/14/2025 08:03:06</publishTime>
+    </File>
+    <File Include="image/Structural Welder %28Steel Structure &amp; Construction Welding%29.png">
+      <publishTime>08/14/2025 08:03:06</publishTime>
+    </File>
+    <File Include="image/Submerged Arc Welder %28SAW%29.png">
+      <publishTime>08/14/2025 08:03:06</publishTime>
+    </File>
+    <File Include="image/TIG Welder %28Tungsten Inert Gas%29.png">
+      <publishTime>08/14/2025 08:03:06</publishTime>
+    </File>
+    <File Include="image/why-choose.jpg">
+      <publishTime>08/12/2025 08:46:35</publishTime>
+    </File>
+    <File Include="image/whychoose.png">
+      <publishTime>08/12/2025 09:30:49</publishTime>
+    </File>
+    <File Include="Industries.aspx">
+      <publishTime>08/15/2025 19:40:56</publishTime>
+    </File>
+    <File Include="jobs.aspx">
+      <publishTime>08/15/2025 19:38:14</publishTime>
+    </File>
+    <File Include="Services.aspx">
+      <publishTime>08/15/2025 18:47:34</publishTime>
+    </File>
+    <File Include="Site.Master">
+      <publishTime>08/13/2025 09:44:45</publishTime>
+    </File>
+    <File Include="Web.config">
+      <publishTime>08/16/2025 14:46:27</publishTime>
+    </File>
+  </ItemGroup>
+</Project>
