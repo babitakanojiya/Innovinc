@@ -1,66 +1,11 @@
 ﻿<%@ Page Title="About Us" Language="C#" MasterPageFile="~/Site.Master" AutoEventWireup="true" CodeBehind="About.aspx.cs" Inherits="WebApplicationsample.About" %>
 
 <asp:Content ID="Content1" ContentPlaceHolderID="MainContent" runat="server">
-    <%--<style>
-.header-right {
-    flex: 1 1 50%;
-    overflow: hidden;
-    display: flex;
-    height: 100%;
-    padding: 0;
-}
+  
+    <style>
 
-.header-right img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover; /* fills without distortion */
-    display: block;
-}
-</style>
-    
 
-    <div class="bg-dark text-white" 
-     style="background: linear-gradient(90deg, #0a1a3d 50%, transparent 50%); position: relative; overflow: hidden;height: 365px;">
-    <div class="container-fluid p-0">
-        <div class="row align-items-stretch g-0" style="min-height: 200px;">
-            
-            <!-- Left Side -->
-            <div class="col-md-6 position-relative d-flex flex-column justify-content-center">
-                <!-- Golden Backward Slash -->
-                <div style="position:absolute; top:0; left:0; width:100%; height:100%;
-                            background: repeating-linear-gradient(
-                                135deg, 
-                                #d4af37 0px, 
-                                #d4af37 10px, 
-                                transparent 10px, 
-                                transparent 20px
-                            ); 
-                            opacity: 0.1;
-                            z-index:0;">
-                </div>
-                
-                <div style="position:relative;z-index:1;padding: 12rem;top: -119px;">
-                    <h1 class="fw-bold">About Us</h1>
-                    <nav aria-label="breadcrumb">
-                        <ol class="breadcrumb mb-0">
-                            <li class="breadcrumb-item"><a href="Default.aspx" class="text-white">Home</a></li>
-                            <li class="breadcrumb-item active text-white" aria-current="page">About</li>
-                        </ol>
-                    </nav>
-                </div>
-            </div>
-            
-
-            <!-- Right Side Full Image -->
-            <div class="col-md-6 header-right">
-                <img src="image\about%20as%20top.png" alt="Sector Image" />
-                
-            </div>
-
-        </div>
-    </div>
-</div>--%>
-            <style>
+/* Base layout */
 .header-section {
     display: flex;
     flex-wrap: nowrap;
@@ -78,17 +23,17 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    overflow: hidden; /* So image doesn’t overflow */
+    overflow: hidden;
 }
 
-/* Left side background with stripes + image */
+/* Left side background */
 .header-left {
     background: repeating-linear-gradient(
-       135deg,
-#0a1a3d 8px,      
-#0a1a3d 16px,     
-#d4af37 29px,     
-#d4af37 21px   
+        135deg,
+        #0a1a3d 8px,
+        #0a1a3d 16px,
+        #d4af37 21px,
+        #d4af37 29px
     );
     opacity: 0.95;
 }
@@ -100,11 +45,10 @@
     width: 100%;
     height: 100%;
     object-fit: cover;
-    opacity: 0.4; /* Makes image blend with stripes */
+    opacity: 0.4;
     z-index: 0;
 }
 
-/* Text overlay */
 .header-content {
     position: relative;
     z-index: 1;
@@ -112,38 +56,54 @@
     padding: 2rem;
 }
 
-/* Right side image */
 .header-right img {
     width: 100%;
     height: 100%;
     object-fit: cover;
 }
 
-/* Responsive adjustments */
+/* ✅ Responsive adjustments */
 @media (max-width: 768px) {
     .header-section {
-        height: 250px;
+        height: auto; /* let content decide height */
     }
+
+    .header-left,
+    .header-right {
+        height: 220px; /* smaller but equal height */
+    }
+
     .header-content {
         padding: 1rem;
     }
+
     .header-content h1 {
         font-size: 1.5rem;
     }
 }
 
 @media (max-width: 480px) {
-    .header-section {
-        height: 220px;
+    .header-left,
+    .header-right {
+        height: 180px; /* even smaller for mobile */
     }
+
     .header-content {
         padding: 0.8rem;
     }
+
     .header-content h1 {
         font-size: 1.2rem;
     }
 }
-</style>
+
+
+
+    </style>
+    
+
+    
+
 
 
     <div class="header-section">

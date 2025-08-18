@@ -1,22 +1,7 @@
 ﻿<%@ Page Title="Industries" Language="C#" MasterPageFile="~/Site.Master" AutoEventWireup="true" CodeBehind="Industries.aspx.cs" Inherits="WebApplicationsample.Industries" %>
 <asp:Content ID="Content1" ContentPlaceHolderID="MainContent" runat="server">
 
-<%--<style>
-.header-right {
-    flex: 1 1 50%;
-    overflow: hidden;
-    display: flex;
-    height: 100%;
-    padding: 0;
-}
 
-.header-right img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover; /* fills without distortion */
-    display: block;
-}
-</style>--%>
         <style>
 .header-section {
     display: flex;
